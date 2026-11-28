@@ -1,0 +1,13 @@
+batch_id,holding_region_code,holding_region_name,country,medicine,category,units_available,days_to_expiry,alert_status,unit_cost_usd,data_label
+MED-101,NOR-R08,Norway Region 08,Norway,Diclofenac 50mg Tabs,Anti-inflammatory,1200,18,Red (<30d Urgent),4.5,Simulated example
+MED-102,NOR-R07,Norway Region 07,Norway,Amoxicillin 500mg Caps,Antibiotic,2500,22,Red (<30d Urgent),6.0,Simulated example
+MED-103,RWA-R01,Rwanda Region 01,Rwanda,Salbutamol 100mcg Inhaler,Respiratory,800,25,Red (<30d Urgent),8.2,Simulated example
+MED-104,EGY-R04,Egypt Region 04,Egypt,Insulin Glargine 100U/mL,Diabetes Care,600,27,Red (<30d Urgent),24.0,Simulated example
+MED-105,NOR-R03,Norway Region 03,Norway,Naproxen 500mg Tabs,Anti-inflammatory,1500,41,Amber (30-60d),5.1,Simulated example
+MED-106,CHE-R07,Switzerland Region 07,Switzerland,Amlodipine 10mg Tabs,Cardiovascular,3000,48,Amber (30-60d),3.8,Simulated example
+MED-107,NLD-R08,Netherlands Region 08,Netherlands,Paracetamol 500mg Tabs,Analgesic,4000,52,Amber (30-60d),2.1,Simulated example
+MED-108,CAN-R06,Canada Region 06,Canada,Metformin 850mg Tabs,Diabetes Care,2200,57,Amber (30-60d),3.4,Simulated example
+MED-109,GBR-R04,United Kingdom Region 04,United Kingdom,Ibuprofen 400mg Tabs,Anti-inflammatory,950,140,Green (>60d Safe),3.0,Simulated example
+MED-110,GBR-R07,United Kingdom Region 07,United Kingdom,Atorvastatin 20mg Tabs,Cardiovascular,1100,185,Green (>60d Safe),5.5,Simulated example
+MED-111,GBR-R02,United Kingdom Region 02,United Kingdom,Cetirizine 10mg Tabs,Antihistamine,1800,210,Green (>60d Safe),2.8,Simulated example
+MED-112,GBR-R05,United Kingdom Region 05,United Kingdom,Prednisolone 5mg Tabs,Immunosuppressant,700,240,Green (>60d Safe),4.9,Simulated example

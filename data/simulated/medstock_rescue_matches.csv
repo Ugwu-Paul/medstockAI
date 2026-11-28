@@ -1,0 +1,5 @@
+rescue_id,medicine,from_region,to_region,units_to_move,days_until_expiry,urgency,reason,estimated_usd_saved,estimated_waste_avoided_kg,status,data_label
+RSC-001,Diclofenac 50mg Tabs,Norway Region 08 (NOR-R08),United Kingdom Region 04 (GBR-R04),900,18,Red (<30d Urgent),"High strain score (75.57) — ICU 81.68%, Elective wait 16.58 wks",4050.0,40.5,Pending Pharmacist Approval,Simulated example
+RSC-002,Amoxicillin 500mg Caps,Norway Region 07 (NOR-R07),United Kingdom Region 07 (GBR-R07),1875,22,Red (<30d Urgent),"High strain score (81.65) — ICU 83.12%, Elective wait 15.75 wks",11250.0,84.4,Pending Pharmacist Approval,Simulated example
+RSC-003,Salbutamol 100mcg Inhaler,Rwanda Region 01 (RWA-R01),United Kingdom Region 02 (GBR-R02),600,25,Red (<30d Urgent),"High strain score (76.51) — ICU 78.42%, Elective wait 18.38 wks",4920.0,27.0,Pending Pharmacist Approval,Simulated example
+RSC-004,Insulin Glargine 100U/mL,Egypt Region 04 (EGY-R04),United Kingdom Region 05 (GBR-R05),450,27,Red (<30d Urgent),"High strain score (84.95) — ICU 80.15%, Elective wait 14.8 wks",10800.0,20.2,Pending Pharmacist Approval,Simulated example
