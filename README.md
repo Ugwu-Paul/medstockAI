@@ -3,6 +3,16 @@
 **Team MedStock AI:** [Emmanuella](https://emmanuellaadio.vercel.app/), Paul, Ramadan  
 **Event:** 10Alytics Global Hackathon 2026 | Track 1: Health  
 **Interactive Prototype:** [View MedStock AI Figma Prototype](https://www.figma.com/proto/REzvdaNFCkh8Z1WrSUxLpQ/MedStock-AI?node-id=88-61&p=f&t=4FoYSF6Ayk24jwbA-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=88%3A61&show-proto-sidebar=1)
+Explore the prototype across three flows:
+  - **Board:** For health board members. See how many of the 212 regions are
+    under high strain, browse every region's strain, recovery and efficiency,
+    open a region's history from 2018 to 2024, follow suggested rescues of
+    expiring medicine, and see the money and waste saved.
+  - **Pharmacist Mobile:** For the pharmacist, on a phone. Check stock and
+    expiry dates, get alerts and notifications, review a rescue suggestion and
+    approve or decline it, and add new stock by scanning a medicine box.
+  - **Pharmacist Desktop:** The same pharmacist tools as the mobile flow, laid
+    out for a larger screen.
 
 ---
 
