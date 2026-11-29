@@ -1,1 +1,6 @@
-pandas, numpy, scipy, matplotlib
+pandas
+numpy
+scipy
+matplotlib
+openpyxl
+xlrd
