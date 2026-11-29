@@ -1,6 +1,6 @@
 # MedStock AI — Regional Health System Triage & Near-Expiry Medication Rescue
 
-**Team MedStock AI:** Emmanuella, Paul, Ramadan  
+**Team MedStock AI:** [Emmanuella](https://emmanuellaadio.vercel.app/), Paul, Ramadan  
 **Event:** 10Alytics Global Hackathon 2026 | Track 1: Health  
 **Interactive Prototype:** [View MedStock AI Figma Prototype](https://www.figma.com/proto/REzvdaNFCkh8Z1WrSUxLpQ/MedStock-AI?node-id=88-61&p=f&t=4FoYSF6Ayk24jwbA-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=88%3A61&show-proto-sidebar=1)
 
