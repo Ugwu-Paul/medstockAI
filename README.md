@@ -3,6 +3,7 @@
 **Team MedStock AI:** [Emmanuella](https://emmanuellaadio.vercel.app/), Paul, Ramadan  
 **Event:** 10Alytics Global Hackathon 2026 | Track 1: Health  
 **Interactive Prototype:** [View MedStock AI Figma Prototype](https://www.figma.com/proto/REzvdaNFCkh8Z1WrSUxLpQ/MedStock-AI?node-id=88-61&p=f&t=4FoYSF6Ayk24jwbA-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=88%3A61&show-proto-sidebar=1)
+
 Explore the prototype across three flows:
   - **Board:** For health board members. See how many of the 212 regions are
     under high strain, browse every region's strain, recovery and efficiency,
@@ -18,7 +19,7 @@ Explore the prototype across three flows:
 
 ## Overview
 
-**MedStock AI** helps hospital boards identify which health regions remain under acute post-pandemic strain and safely redistributes near-expiry medication batches from low-strain regions to high-strain, slow-recovery priority regions before stock expires.
+**MedStock AI** helps health boards identify which health regions remain under acute post-pandemic strain and safely redistributes near-expiry medication batches from low-strain regions to high-strain, slow-recovery priority regions before stock expires.
 
 > **Data Disclaimer:** All regional performance figures come from the official 10Alytics Challenge dataset (simulated). SKU-level inventory, expiry windows, procurement savings, and waste metrics are a separate **Simulated example** built on top of our official 2024 region scores and are never presented as empirical findings.
 
@@ -70,7 +71,7 @@ MedStock-AI/
 │   │
 │   ├── processed/
 │   │   ├── master_table.xls
-│   │   └── region_scores.csv
+│   │   └── region_scores.xlsx
 │   │
 │   └── simulated/
 │       ├── medstock_simulated_inventory.csv
